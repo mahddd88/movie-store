@@ -1,0 +1,21 @@
+
+.swiper-pagination-bullet{
+    background-color:var(--color-rose-900);
+}
+
+.swiper-button-next{
+     color:var(--color-rose-800);
+     width: 1rem;
+}
+.swiper-button-prev{
+    color:var(--color-rose-800);
+     width: 1rem;
+}
+
+
+
+
+
+
+
+
